@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h1 class="page-title">Admin Dashboard</h1>
+
+    <div class="info-box">
+        <h2>Total Sales: <span class="gold-text">$ {{ total_sales }}</span></h2>
+    </div>
+
+    <h3>Reservations</h3>
+
+    <table class="styled-table">
+        <tr>
+            <th>Name</th>
+            <th>Seat</th>
+            <th>Price</th>
+            <th>Code</th>
+            <th>Action</th>
+        </tr>
+
+        {% for item in rows %}
+        {% set r = item.reservation %}
+        <tr>
+            <td>{{ r.passengerName }}</td>
+            <td>Row {{ r.seatRow }}, Col {{ r.seatColumn }}</td>
+            <td>${{ item.price }}</td>
+            <td>{{ r.eTicketNumber }}</td>
+            <td>
+                <a class="btn-delete" href="{{ url_for('reservations.delete_reservation', id=r.id) }}">
+                    Delete
+                </a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <a class="btn-mizzou-secondary" href="{{ url_for('reservations.seating_chart') }}">View Seating Chart</a>
+</div>
+{% endblock %}

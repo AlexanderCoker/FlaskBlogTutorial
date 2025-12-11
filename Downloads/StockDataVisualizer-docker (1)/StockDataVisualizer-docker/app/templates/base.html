@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mizzou Reservation System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<body>
+
+<div class="nav-bar">
+    <a href="{{ url_for('reservations.index') }}">Home</a>
+    <a href="{{ url_for('reservations.admin_login') }}">Admin</a>
+    <a href="{{ url_for('reservations.reserve') }}">Reservations</a>
+</div>
+
+<div class="page-wrapper">
+    ...
+
+
+<div class="page-wrapper">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+        <div class="flash-container">
+            {% for category, message in messages %}
+                <div class="flash {{ category }}">{{ message }}</div>
+            {% endfor %}
+        </div>
+    {% endif %}
+    {% endwith %}
+
+    {% block content %}{% endblock %}
+</div>
+
+</body>
+</html>

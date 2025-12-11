@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h1 class="page-title">Mizzou Bus Reservation System</h1>
+
+    <div class="menu-box">
+        <a class="btn-mizzou" href="{{ url_for('reservations.reserve') }}">Reserve a Seat</a>
+        <a class="btn-mizzou-secondary" href="{{ url_for('reservations.admin_login') }}">Admin Login</a>
+    </div>
+</div>
+{% endblock %}

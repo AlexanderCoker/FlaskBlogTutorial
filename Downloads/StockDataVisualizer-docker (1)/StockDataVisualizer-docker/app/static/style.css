@@ -1,0 +1,230 @@
+/* ------------------------------
+   MIZZOU BRAND THEME
+   ------------------------------ */
+
+/* PAGE BACKGROUND */
+body {
+    background-color: #FFEDCF; /* Gold Tint 3 */
+    color: #000000; /* Black */
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* NAVIGATION BAR */
+nav {
+    background-color: #000000; /* Black */
+    padding: 15px;
+}
+
+nav a {
+    color: #FDB719; /* Mizzou Gold */
+    font-size: 1.4em;
+    margin-right: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #FFD17D; /* Gold Tint 1 */
+}
+
+/* MAIN HEADER */
+h1, h2 {
+    color: #000000; /* Black */
+    border-bottom: 3px solid #FDB719; /* Gold underline */
+    padding-bottom: 5px;
+}
+
+/* FORM LABELS */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #000000;
+}
+
+/* INPUTS AND SELECTS */
+input[type="text"],
+input[type="date"],
+select {
+    width: 250px;
+    padding: 10px;
+    border: 2px solid #989898; /* Black Tint 2 */
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+/* BUTTONS */
+button {
+    background-color: #FDB719; /* Mizzou Gold */
+    color: #000000; /* Black text */
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #FFD17D; /* Gold Tint 1 */
+}
+
+/* ERROR MESSAGES */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    background-color: #FFD17D; /* Gold Tint 1 */
+    color: #000000;
+    padding: 8px;
+    margin-top: 5px;
+    border-left: 5px solid #000000; /* Black accent */
+}
+
+/* CONTENT AREA */
+.content {
+    padding: 20px;
+}
+
+/* CHART AREA */
+.chart-container {
+    margin-top: 30px;
+    background-color: #FFFFFF;
+    border: 2px solid #D4D4D4; /* Black Tint 3 */
+    padding: 20px;
+    border-radius: 8px;
+}
+
+:root {
+    --mizzou-black: #000000;
+    --mizzou-gold: #FDB719;
+
+    --black-tint1: #333333;
+    --black-tint2: #989898;
+    --black-tint3: #D4D4D4;
+
+    --gold-tint1: #FFD17D;
+    --gold-tint2: #FFDFA5;
+    --gold-tint3: #FFEDCF;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 70%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.page-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 30px;
+}
+
+.menu-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-box, .info-box {
+    background: white;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 60%;
+    padding: 10px;
+    margin: 10px 0 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.btn-mizzou {
+    background: black;
+    color: gold;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-mizzou-secondary {
+    background: gold;
+    color: black;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-delete {
+    background: #b30000;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.styled-table th, .styled-table td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+.seat-full {
+    background: #ffcccc;
+}
+
+.seat-empty {
+    background: #ccffcc;
+}
+
+.gold-text {
+    color: #D4AF37;
+    font-weight: bold;
+}
+
+.reservation-code {
+    font-size: 28px;
+    color: black;
+    font-weight: bold;
+}
+
+.link-small {
+    font-size: 14px;
+    display: block;
+    margin-top: 15px;
+}
+
+.nav-bar {
+    background-color: black;
+    padding: 10px 30px;
+    text-align: left;
+}
+
+.nav-bar a {
+    margin-right: 30px;
+    font-size: 22px;
+    text-decoration: none;
+    color: #D4AF37;
+}

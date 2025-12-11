@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h1 class="page-title">Reservation Successful!</h1>
+
+    <div class="info-box">
+        <p>Thank you, <strong>{{ first }} {{ last }}</strong>.</p>
+        <p>Your reservation code is:</p>
+        <h2 class="reservation-code">{{ code }}</h2>
+    </div>
+
+    <a class="btn-mizzou" href="{{ url_for('reservations.index') }}">Back to Home</a>
+</div>
+{% endblock %}

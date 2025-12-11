@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h1 class="page-title">Reserve Your Seat</h1>
+
+    {% if success_message %}
+    <div class="info-box">
+        <p>{{ success_message }}</p>
+        <p>Your eticket number is: <strong>{{ code }}</strong></p>
+    </div>
+    {% endif %}
+
+    <h2>Seating Chart</h2>
+    <p>X = Reserved Seat : O = Available Seat</p>
+
+    <div class="seat-chart-box">
+        <pre>
+{% for row in seat_status %}
+{{ row }}
+{% endfor %}
+        </pre>
+    </div>
+
+    <form method="POST" class="form-box">
+        <label>First Name</label>
+        <input type="text" name="first_name" required>
+
+        <label>Last Name</label>
+        <input type="text" name="last_name" required>
+
+        <label>Seat Row (1–12)</label>
+        <input type="number" name="row" min="1" max="12" required>
+
+        <label>Seat Column (1–4)</label>
+        <input type="number" name="column" min="1" max="4" required>
+
+        <button type="submit" class="btn-mizzou">Submit Reservation</button>
+    </form>
+
+    <a class="link-small" href="{{ url_for('reservations.index') }}">Return to Main Menu</a>
+</div>
+{% endblock %}

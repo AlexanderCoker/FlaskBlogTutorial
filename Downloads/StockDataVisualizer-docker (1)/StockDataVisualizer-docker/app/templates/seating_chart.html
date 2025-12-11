@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container">
+    <h1 class="page-title">Seating Chart</h1>
+
+    <table class="styled-table">
+        <tr>
+            <th>Row</th>
+            <th>Seat 1</th>
+            <th>Seat 2</th>
+            <th>Seat 3</th>
+            <th>Seat 4</th>
+        </tr>
+
+        {% for row in range(0, 12) %}
+        <tr>
+            <td><strong>{{ row + 1 }}</strong></td>  {# <- IMPORTANT: +1 here #}
+
+            {% for col in range(0, 4) %}
+            {% set seat = seat_map[row][col] %}
+            <td class="{{ 'seat-full' if seat else 'seat-empty' }}">
+                {% if seat %}
+                    {{ seat }}
+                {% else %}
+                    Available
+                {% endif %}
+            </td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </table>
+
+    <a class="btn-mizzou-secondary" href="{{ url_for('reservations.admin_dashboard') }}">Back to Dashboard</a>
+</div>
+{% endblock %}
